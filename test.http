@@ -1,0 +1,10 @@
+### Get all items
+GET http://localhost:3000/api/store
+
+### Create an item
+POST http://localhost:3000/api/store
+Content-Type: application/json
+
+{
+  "name": "محصول جدید"
+}
